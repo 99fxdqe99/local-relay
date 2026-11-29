@@ -1,0 +1,49 @@
+LocalRelay 许可条款（源码公开 · 禁止商业使用）
+Copyright (c) 2026 LocalRelay contributors. All rights reserved.
+
+────────────────────────────────────────
+一、允许
+────────────────────────────────────────
+1. 个人学习、研究、调试网络转发原理
+2. 在自己拥有或已获授权使用的网络中自用
+3. 为非商业目的复制、修改源码
+
+────────────────────────────────────────
+二、禁止
+────────────────────────────────────────
+1. 任何商业用途：出售、出租、以收费方式提供本软件或其功能
+2. 将本软件作为付费产品、付费服务、订阅服务的组成部分
+3. 预装、捆绑进任何以营利为目的的软件、硬件、镜像或分发渠道
+4. 以本项目代码换取报酬，包括代客部署、代客配置、代客运维
+5. 去除或隐藏本版权声明与本条款
+
+────────────────────────────────────────
+三、修改与再分发
+────────────────────────────────────────
+1. 允许为非商业目的修改与再分发
+2. 再分发时必须原样保留本文件
+3. 衍生作品继续适用本条款，不得改为允许商业使用的许可
+
+────────────────────────────────────────
+四、无担保
+────────────────────────────────────────
+本软件按"现状"提供，不附带任何明示或默示的担保，包括但不限于
+适销性、特定用途适用性和不侵权的担保。作者不对使用本软件造成的
+任何直接或间接损失承担责任。
+
+────────────────────────────────────────
+五、说明
+────────────────────────────────────────
+本条款不属于 OSI 认可的开源协议，属于"源码公开、禁止商用"。
+如需商业授权，须另行取得版权持有人的书面许可。
+
+────────────────────────────────────────
+English summary (the Chinese text above prevails)
+────────────────────────────────────────
+Permission is granted to study, modify and use this software for
+personal, non-commercial purposes only.
+Any commercial use — selling, renting, charging for access, bundling
+into a paid product or service — is prohibited without a separate
+written license from the copyright holder.
+Redistributions must retain this file and keep the same restrictions.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

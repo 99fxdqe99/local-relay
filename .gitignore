@@ -1,0 +1,16 @@
+# 本地运行产物
+LocalRelay.exe
+*.exe
+*.pdb
+
+# 真实配置（含上游地址和密码），绝不提交
+relay.ini
+*.ini
+!relay.example.ini
+
+# 编辑器与系统垃圾
+.vs/
+bin/
+obj/
+.DS_Store
+Thumbs.db
