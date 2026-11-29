@@ -4,6 +4,22 @@
 
 写给这类场景：某个程序不读系统代理，或者你只想让「这一个程序」走指定线路，别的流量保持原样。
 
+## 三分钟跑起来
+
+不用编译，压缩包里已经带了 `LocalRelay.exe`：
+
+1. 把 `relay.example.ini` 复制一份，改名 `relay.ini`
+2. 打开它，填上你自己的上游代理：`upstream_host`、`upstream_port`，需要认证的再填 `upstream_user`、`upstream_pass`
+3. 双击 `LocalRelay.exe`，看到 `已启动 127.0.0.1:8877 -> ...` 就好了
+
+然后把要走上游的那个程序指向 `http://127.0.0.1:8877`。怎么指，见下面的「用法」。
+
+不想用配置文件，也可以直接在命令行给参数：
+
+```
+LocalRelay.exe --listen 127.0.0.1:8877 --upstream 你的地址:端口 --user 用户名 --pass 密码
+```
+
 ## 它能做什么
 
 - 接收标准的 **HTTP 代理请求**（`CONNECT` 隧道 + 明文 `GET/POST`）
